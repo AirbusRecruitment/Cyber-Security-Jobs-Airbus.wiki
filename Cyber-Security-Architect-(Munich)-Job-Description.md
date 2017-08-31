@@ -32,3 +32,5 @@ Vulnerability scanner, e.g. Qualys, Greenbone, Nexpose
 Ticketing Systems, e.g. Remedy, OTRS
 Ability to work in an international context and excellent communication skills
 Negotiation level of German and English
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
