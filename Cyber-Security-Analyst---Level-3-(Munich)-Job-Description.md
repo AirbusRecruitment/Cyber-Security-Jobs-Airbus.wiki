@@ -24,3 +24,5 @@ Ausgezeichnete Kommunikationsfähigkeit in Wort und Schrift und nachweisbare Fä
 Fließende Deutsch- und Englisch-Kenntnisse
 
 Die Bereitschaft zu gelegentlichen Dienstreisen wird vorausgesetzt
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
