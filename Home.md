@@ -4,5 +4,5 @@ If you would like to apply for any of these brilliant roles or any of the many o
 
 www.jobs.airbus.com
 
-Don't delay - apply today and start building the future of flight!
+Don't delay - apply today and start helping make the world a safer place!
 
