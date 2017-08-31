@@ -22,3 +22,5 @@ Ausgeprägtes analytisches Denken und eine schnelle Auffassungsgabe
 Flexibilität in einem agilen und stark wachsenden Arbeits- und Kundenumfeld
 Verhandlungssichere Deutsch- und Englischkenntnisse
 Reisebereitschaft
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
