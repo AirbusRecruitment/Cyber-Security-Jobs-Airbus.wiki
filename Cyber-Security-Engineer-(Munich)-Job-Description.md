@@ -32,3 +32,5 @@ Ticketing Systeme z.B. Remedy, OTRS
 
 Gute Kommunikationsfähigkeiten sowie Fähigkeit zur Teamarbeit und ein einem internationalen Umfeld
 Verhandlungssichere Deutsch- und Englischkenntnisse
+
+To apply for this job or many other exciting career opportunities at Airbus, visit our careers site at www.jobs.airbus.com
